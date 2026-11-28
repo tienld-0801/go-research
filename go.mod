@@ -3,7 +3,7 @@ module go-backend
 go 1.25.0
 
 require (
-	github.com/go-playground/validator/v10 v10.30.1
+	github.com/go-playground/validator/v10 v10.30.2
 	github.com/gofiber/contrib/monitor v0.1.2
 	github.com/gofiber/contrib/v3/swaggerui v1.0.1
 	github.com/gofiber/fiber/v3 v3.3.0
